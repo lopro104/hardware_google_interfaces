@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42a3c390_a8bcb682",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-02-28T18:52:58Z",
+      "side": 1,
+      "message": "hardware.google.pixel?\nhardware.google? (matches the path)",
+      "range": {
+        "startLine": 5,
+        "startChar": 20,
+        "endLine": 5,
+        "endChar": 25
+      },
+      "revId": "b3633bfafc357d34b995510c21b46cc7a8eefa3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
