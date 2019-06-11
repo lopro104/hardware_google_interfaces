@@ -1,0 +1,42 @@
+#include "Lazy.h"
+
+#include <hidl/HidlTransportSupport.h>
+
+namespace hardware {
+namespace google {
+namespace lazy {
+namespace V1_0 {
+namespace implementation {
+
+// Methods from ::android::frameworks::lazy::V1_0::ILazy follow.
+Return<void> Lazy::sayHello(sayHello_cb _hidl_cb) {
+    hidl_string message = "Hello, world!";
+    _hidl_cb(message);
+
+    return Void();
+}
+
+}  // namespace implementation
+}  // namespace V1_0
+}  // namespace lazy
+}  // namespace google
+}  // namespace hardware
+
+int main(int /* argc */, char* /* argv */ []) {
+    // This function must be called before you join to ensure the proper
+    // number of threads are created. The threadpool will never exceed
+    // size one because of this call.
+    ::android::hardware::configureRpcThreadpool(1 /*threads*/, true /*willJoin*/);
+
+    ::android::sp lazy = new ::hardware::google::lazy::V1_0::implementation::Lazy();
+    const ::android::status_t status = lazy->registerAsService();
+    if (status != ::android::OK) {
+        return 1; // or handle error
+    }
+
+    // Adds this thread to the threadpool, resulting in one total
+    // thread in the threadpool. We could also do other things, but
+    // would have to specify 'false' to willJoin in configureRpcThreadpool.
+    ::android::hardware::joinRpcThreadpool();
+    return 1; // joinRpcThreadpool should never return
+}

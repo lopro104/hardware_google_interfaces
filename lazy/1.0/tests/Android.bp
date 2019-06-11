@@ -1,0 +1,13 @@
+cc_binary {
+    name: "lazy_test",
+    srcs: ["lazy_test.cpp"],
+    shared_libs: [
+        "libbase",
+	"libhidlbase",
+	"libhidltransport",
+	"liblog",
+	"libutils",
+	"hardware.google.lazy@1.0",
+    ],
+}
+

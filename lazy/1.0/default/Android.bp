@@ -1,0 +1,16 @@
+cc_binary {
+    name: "hardware.google.lazy@1.0-service",
+    relative_install_path: "hw",
+    defaults: ["hidl_defaults"],
+    init_rc: ["lazy.rc"],
+    vendor: true,
+    srcs: [
+        "Lazy.cpp",
+    ],
+    shared_libs: [
+        "libhidlbase",
+        "libhidltransport",
+        "libutils",
+        "hardware.google.lazy@1.0",
+    ],
+}
