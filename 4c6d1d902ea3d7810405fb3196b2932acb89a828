@@ -1,0 +1,8 @@
+Code-Review+1: Yifan Hong <elsk@google.com>
+Code-Review+2: Wei Wang <wvw@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Wei Wang <wvw@google.com>
+Submitted-at: Thu, 12 Sep 2019 23:44:04 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/hardware/google/interfaces/+/1120951
+Project: platform/hardware/google/interfaces
+Branch: refs/heads/master
