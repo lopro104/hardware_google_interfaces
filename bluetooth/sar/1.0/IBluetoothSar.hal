@@ -1,0 +1,44 @@
+/*
+ * Copyright 2020 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+/**
+ * This is pixel only extension for Bluetooth HAL.
+ */
+package hardware.google.bluetooth.sar@1.0;
+
+interface IBluetoothSar {
+    /**
+     * API to set Bluetooth Tx power capability.
+     *
+     * This API must be invoked whenever Tx power of Bluetooth capability need
+     * to changed.
+     *
+     * @param cap Bluetooth Tx capability.
+     */
+    oneway setBluetoothTxPowerCap(int8_t cap);
+
+    /**
+     * API to set Bluetooth Tx power capability of each tech.
+     *
+     * This API must be invoked whenever Tx power of Bluetooth capability need
+     * to changed for tech include BR/EDR/BLE.
+     *
+     * @param brCap Bluetooth Tx capability for BR.
+     * @param edrCap Bluetooth Tx capability for EDR.
+     * @param bleCap Bluetooth Tx capability for BLE.
+     */
+    oneway setBluetoothTechBasedTxPowerCap(int8_t brCap, int8_t edrCap, int8_t bleCap);
+};
