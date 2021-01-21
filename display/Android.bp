@@ -1,3 +1,13 @@
+package {
+    default_applicable_licenses: ["hardware_google_interfaces_display_license"],
+}
+
+license {
+    name: "hardware_google_interfaces_display_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+}
+
 aidl_interface {
     name: "com.google.hardware.pixel.display",
     vendor_available: true,
