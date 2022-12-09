@@ -48,5 +48,8 @@ interface IDisplay {
   int setMinIdleRefreshRate(in int fps);
   int setRefreshRateThrottle(in int delayMs);
   com.google.hardware.pixel.display.HistogramErrorCode histogramSample(in android.hardware.graphics.common.Rect roi, in com.google.hardware.pixel.display.Weight weight, in com.google.hardware.pixel.display.HistogramPos pos, in com.google.hardware.pixel.display.Priority pri, out char[] histogrambuffer);
+<<<<<<< HEAD   (0f7188 Merge "Introduce BluetoothCcc 1.1 hal am: d54a404dea am: 1c8)
   com.google.hardware.pixel.display.PanelCalibrationStatus getPanelCalibrationStatus();
+=======
+>>>>>>> BRANCH (eb1b4f Update pixel-display V5 interface am: 2be42bf498 am: 6e4cdfc)
 }
