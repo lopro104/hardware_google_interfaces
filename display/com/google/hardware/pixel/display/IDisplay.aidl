@@ -20,7 +20,10 @@ import com.google.hardware.pixel.display.HbmState;
 import com.google.hardware.pixel.display.LbeState;
 import com.google.hardware.pixel.display.Weight;
 import com.google.hardware.pixel.display.HistogramPos;
+<<<<<<< TARGET BRANCH (0f7188 Merge "Introduce BluetoothCcc 1.1 hal am: d54a404dea am: 1c8)
 import com.google.hardware.pixel.display.PanelCalibrationStatus;
+=======
+>>>>>>> SOURCE BRANCH (eb1b4f Update pixel-display V5 interface am: 2be42bf498 am: 6e4cdfc)
 import com.google.hardware.pixel.display.Priority;
 import android.hardware.common.NativeHandle;
 import android.hardware.graphics.common.Rect;
@@ -166,6 +169,7 @@ interface IDisplay {
     HistogramErrorCode histogramSample(in Rect roi, in Weight weight, in HistogramPos pos,
                                        in Priority pri, out char[] histogrambuffer);
 
+<<<<<<< TARGET BRANCH (0f7188 Merge "Introduce BluetoothCcc 1.1 hal am: d54a404dea am: 1c8)
     /**
      * Get the panel calibration status.
      *
@@ -173,4 +177,6 @@ interface IDisplay {
      */
     PanelCalibrationStatus getPanelCalibrationStatus();
 
+=======
+>>>>>>> SOURCE BRANCH (eb1b4f Update pixel-display V5 interface am: 2be42bf498 am: 6e4cdfc)
 }
