@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56fa5151_3140d395",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3740266
+      },
+      "writtenOn": "2024-12-28T14:43:31Z",
+      "side": 1,
+      "message": "https://cs.android.com/android/_/android/platform/hardware/google/interfaces/+/5b6e960a2a6b07f57223cfb2d2e60abf4dc59261",
+      "revId": "19be740269f84ec9d72673b0d524aaabf39c26dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
