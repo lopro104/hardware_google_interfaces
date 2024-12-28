@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "221b8d3e_507fe190",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3740266
+      },
+      "writtenOn": "2024-12-28T13:48:20Z",
+      "side": 1,
+      "message": "external/googleapis/google/cloud/talent/v4/company.proto",
+      "revId": "5b6e960a2a6b07f57223cfb2d2e60abf4dc59261",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
