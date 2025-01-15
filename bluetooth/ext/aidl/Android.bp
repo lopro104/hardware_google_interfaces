@@ -22,7 +22,7 @@ aidl_interface {
         ndk: {
             apex_available: [
                 "//apex_available:platform",
-                "com.android.bt",
+                "com.android.btservices",
             ],
             min_sdk_version: "33",
         },
